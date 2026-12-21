@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+
 use App\Models\Student;
 
 class StudentController extends Controller
@@ -12,9 +13,20 @@ class StudentController extends Controller
     {
         return Student::all();
     }
-    function addStudent(Request $req)
+
+
+    function addStudent(Request $request)
     {
-        return $req->input();
-        
+
+
+        $student = new Student();
+        $student->name = $request->name;
+        $student->email = $request->email;
+        $student->phone = $request->phone;
+        if ($student->save()) {
+            return ["result" => "Student added"];
+        } else {
+            return ["result" => "Student failed"];
+        }
     }
 }
