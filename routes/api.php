@@ -15,4 +15,7 @@ Route::get("/test",function(){
     return["name"=>"parvez alam", 'channel'=>"code step by step"];
 });
 
+
+
 Route::get('students',[StudentController::class,'list']);
+Route::post('add',[StudentController::class,'addStudent']);

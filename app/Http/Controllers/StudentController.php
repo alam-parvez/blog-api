@@ -12,4 +12,9 @@ class StudentController extends Controller
     {
         return Student::all();
     }
+    function addStudent(Request $req)
+    {
+        return $req->input();
+        
+    }
 }
