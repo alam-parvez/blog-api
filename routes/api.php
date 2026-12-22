@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\StudentController;
+use App\Http\Controllers\MemberController;
 
 
 Route::get('/user', function (Request $request) {
@@ -26,4 +27,6 @@ Route::post('add-student',[StudentController::class,'addStudent']);
 Route::put('update-student',[StudentController::class,'updateStudent']);
 
 Route::delete('delete-student/{id}',[StudentController::class,'deleteStudent']);
+
+
 
