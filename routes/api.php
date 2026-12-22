@@ -29,4 +29,6 @@ Route::put('update-student',[StudentController::class,'updateStudent']);
 Route::delete('delete-student/{id}',[StudentController::class,'deleteStudent']);
 
 
+Route::resource('member', MemberController::class);
+
 

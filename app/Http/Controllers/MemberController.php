@@ -3,8 +3,10 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Student;
 
-class MakeController extends Controller
+
+class MemberController extends Controller
 {
     /**
      * Display a listing of the resource.
@@ -12,6 +14,8 @@ class MakeController extends Controller
     public function index()
     {
         //
+        $student = Student::class::all();
+        return ['result'=>"list of members"];
     }
 
     /**
@@ -20,6 +24,9 @@ class MakeController extends Controller
     public function create()
     {
         //
+          return ['result'=>"list created"];
+      
+
     }
 
     /**
@@ -28,6 +35,7 @@ class MakeController extends Controller
     public function store(Request $request)
     {
         //
+          return ['result'=>"new members added"];
     }
 
     /**
@@ -52,6 +60,7 @@ class MakeController extends Controller
     public function update(Request $request, string $id)
     {
         //
+                  return ['result'=>"new member added"];
     }
 
     /**
