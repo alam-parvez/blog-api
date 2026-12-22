@@ -29,4 +29,18 @@ class StudentController extends Controller
             return ["result" => "Student failed"];
         }
     }
+
+    function updateStudent(Request $request)
+    {
+        // return "update student";
+        $student = Student::find($request->id);
+        $student->name = $request->name;
+        $student->email = $request->email;
+        $student->phone = $request->phone;
+        if ($student->save()) {
+            return ["result" => "Student details updated"];
+        } else {
+            return ["result" => "Student details upload failed"];
+        }
+    }
 }

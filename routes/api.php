@@ -21,3 +21,6 @@ Route::get('students',[StudentController::class,'list']);
 // Route::post('add',[StudentController::class,'addStudent']);
 
 Route::post('add-student',[StudentController::class,'addStudent']);
+
+
+Route::put('update-student',[StudentController::class,'updateStudent']);
