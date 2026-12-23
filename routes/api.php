@@ -2,8 +2,12 @@
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+
+
 use App\Http\Controllers\StudentController;
 use App\Http\Controllers\MemberController;
+use App\Http\Controllers\UserAuthController;
+
 
 
 Route::get('/user', function (Request $request) {
@@ -31,4 +35,5 @@ Route::delete('delete-student/{id}',[StudentController::class,'deleteStudent']);
 
 Route::resource('member', MemberController::class);
 
-
+Route::post('signup',[UserAuthController::class,'signup']);
+Route::post('login',[UserAuthController::class,'login']);
